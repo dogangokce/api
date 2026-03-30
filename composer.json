@@ -1,0 +1,46 @@
+{
+    "name": "bipanel/api",
+    "description": "API package for Bipanel CMS",
+    "type": "package",
+    "license": "MIT",
+    "keywords": [
+        "bipanel",
+        "bipanel cms",
+        "bipanel platform",
+        "bipanel api"
+    ],
+    "homepage": "https://bihostnet.com",
+    "authors": [
+        {
+            "name": "Doğan GÖKÇE",
+            "email": "iletisim@dogangokce.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "Bipanel\\Api\\": "src"
+        }
+    },
+    "require": {
+        "google/auth": "^1.28"
+    },
+    "require-dev": {
+        "knuckleswtf/scribe": "^5.0",
+        "laravel/pint": "^1.5.0",
+        "phpunit/phpunit": "^9.0|^10.0|^11.0"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Bipanel\\Api\\Providers\\ApiServiceProvider"
+            ],
+            "aliases": {
+                "ApiHelper": "Bipanel\\Api\\Facades\\ApiHelper"
+            }
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable"
+}
